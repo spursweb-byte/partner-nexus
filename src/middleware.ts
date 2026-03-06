@@ -12,6 +12,6 @@ export default withAuth({
 // すべてのページに適用（ただしAPIのauth関連や静的ファイルは除く）
 export const config = {
     matcher: [
-        "/((?!api/auth|_next/static|_next/image|favicon.ico|logo.png).*)",
+        "/((?!api/auth|auth/signin|_next/static|_next/image|favicon.ico|logo.png).*)",
     ],
 };
