@@ -1,0 +1,108 @@
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 30% 30%, transparent 0%, rgba(255, 255, 255, 0.1) 100%);
+    backdrop-filter: blur(15px);
+    z-index: 1;
+}
+
+/* アジュールブルーとイエローのダイナミックなぼんやり */
+.gradient-sphere {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.75;
+    z-index: -1;
+}
+
+/* もっと濃いアジュールブルー */
+.sphere-1 {
+    width: 85vw;
+    height: 85vh;
+    background: radial-gradient(circle, #0056b3 0%, #007fff 60%, transparent 80%);
+    top: -15%;
+    left: -10%;
+    animation: dynamic-float 12s infinite alternate ease-in-out;
+}
+
+/* アジュール系ブルー 2 (シアン寄り) */
+.sphere-2 {
+    width: 90vw;
+    height: 90vh;
+    background: radial-gradient(circle, #00bfff 0%, #007fff 60%, transparent 85%);
+    bottom: -20%;
+    right: -10%;
+    animation: dynamic-float 15s infinite alternate-reverse ease-in-out;
+}
+
+/* アクセントのイエロー */
+.sphere-3 {
+    width: 60vw;
+    height: 60vh;
+    background: radial-gradient(circle, #fbbf24 0%, #f59e0b 40%, transparent 75%);
+    top: 20%;
+    right: 15%;
+    opacity: 0.5;
+    animation: dynamic-float 20s infinite alternate ease-in-out;
+}
+
+/* もう一つのイエローぼんやり */
+.sphere-4 {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.4;
+    z-index: -1;
+    width: 50vw;
+    height: 50vh;
+    background: radial-gradient(circle, #fef3c7 0%, #fbbf24 50%, transparent 80%);
+    bottom: 20%;
+    left: 10%;
+    animation: dynamic-float 18s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes dynamic-float {
+    0% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+
+    33% {
+        transform: translate(12vw, 15vh) scale(1.15) rotate(15deg);
+    }
+
+    66% {
+        transform: translate(-12vw, 10vh) scale(0.85) rotate(-10deg);
+    }
+
+    100% {
+        transform: translate(8vw, -12vh) scale(1.1) rotate(8deg);
+    }
+}
+
+.bg-grid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(rgba(0, 127, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 127, 255, 0.08) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: 0;
+    opacity: 0.5;
+}

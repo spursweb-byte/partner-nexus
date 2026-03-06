@@ -1,0 +1,129 @@
+.table-container {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.table-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.table-header-row h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+.search-box {
+    position: relative;
+    width: 300px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.6rem 1rem 0.6rem 2.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--card-border);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--foreground);
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.search-icon {
+    position: absolute;
+    left: 0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.partner-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+}
+
+.partner-table th {
+    padding: 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.partner-table td {
+    padding: 1rem;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--card-border);
+    transition: background-color 0.2s;
+}
+
+.partner-table tr:last-child td {
+    border-bottom: none;
+}
+
+.partner-table tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.center {
+    text-align: center;
+}
+
+.company-cell {
+    font-weight: 600;
+    color: #fff;
+}
+
+.email-cell {
+    color: var(--muted);
+}
+
+.date-cell {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.action-cell {
+    text-align: right;
+}
+
+.icon-btn {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: var(--muted);
+    transition: all 0.2s;
+}
+
+.icon-btn:hover {
+    color: var(--primary);
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.empty-state {
+    padding: 3rem;
+    text-align: center;
+    color: var(--muted);
+    font-style: italic;
+}
